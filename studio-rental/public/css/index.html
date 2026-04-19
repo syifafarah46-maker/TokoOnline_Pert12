@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+    <div class="hero-content">
+        <h1 class="hero-title">Find Your <span class="highlight">Perfect Sound Studio</span></h1>
+        <form class="search-form">
+            <div class="search-group">
+                <label for="type">Type</label>
+                <select class="search-control" id="type">
+                    <option>Semua</option>
+                    <option>Vocal</option>
+                    <option>Rehearsal</option>
+                </select>
+            </div>
+            <div class="search-group">
+                <label for="price">Price</label>
+                <select class="search-control" id="price">
+                    <option>Semua Harga</option>
+                    <option>Rp 100.000 - Rp 200.000</option>
+                    <option>Rp 201.000 - Rp 400.000</option>
+                </select>
+            </div>
+            <div class="search-group">
+                <label for="area">Area</label>
+                <select class="search-control" id="area">
+                    <option>Semua Area</option>
+                    <option>Jakarta</option>
+                    <option>Bandung</option>
+                </select>
+            </div>
+            <button type="submit" class="search-btn">Search</button>
+        </form>
+    </div>
+</section>
+
+<!-- STUDIO GRID -->
+<section class="main-content-area">
+    <div class="studio-grid">
+        
+        <!-- Studio Card 1 -->
+        <div class="studio-card-v2">
+            <div class="card-image-wrapper">
+                <img src="images/studio_a.jpg" alt="Studio A" class="card-image">
+            </div>
+            <div class="card-body">
+                <h3 class="card-title">Studio A - The Masterpiece</h3>
+                <p class="location-text">Jakarta Selatan</p>
+                <p class="card-price">Rp 350.000/jam</p>
+                <a href="#" class="card-btn-detail">Lihat Detail →</a>
+            </div>
+        </div>
+
+        <!-- Studio Card 2 -->
+        <div class="studio-card-v2">
+            <div class="card-image-wrapper">
+                <img src="images/studio_b.jpg" alt="Studio B" class="card-image">
+            </div>
+            <div class="card-body">
+                <h3 class="card-title">Studio B - Vocal Booth</h3>
+                <p class="location-text">Jakarta Barat</p>
+                <p class="card-price">Rp 200.000/jam</p>
+                <a href="#" class="card-btn-detail">Lihat Detail →</a>
+            </div>
+        </div>
+
+        <!-- Studio Card 3 -->
+        <div class="studio-card-v2">
+            <div class="card-image-wrapper">
+                <img src="images/studio_c.jpg" alt="Studio C" class="card-image">
+            </div>
+            <div class="card-body">
+                <h3 class="card-title">Studio C - Rehearsal Room</h3>
+                <p class="location-text">Bandung</p>
+                <p class="card-price">Rp 150.000/jam</p>
+                <a href="#" class="card-btn-detail">Lihat Detail →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
